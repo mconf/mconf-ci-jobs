@@ -48,3 +48,6 @@ jobs:
         with:
           version: ${{ inputs.golangci-lint-version }}
           args: --timeout=10m
+
+      - name: Throwaway zizmor test
+        uses: actions/checkout@v4
