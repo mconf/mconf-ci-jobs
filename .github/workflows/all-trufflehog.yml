@@ -22,7 +22,7 @@ jobs:
     runs-on: ${{ fromJSON(inputs.runs-on || '["self-hosted", "latest"]') }}
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4  # zizmor: ignore[artipacked,unpinned-uses]
+      - uses: actions/checkout@v7  # zizmor: ignore[artipacked,unpinned-uses]
         with:
           fetch-depth: 0
 

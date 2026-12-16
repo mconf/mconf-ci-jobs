@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 15
     steps:
     - name: Check out Source Repository  # zizmor: ignore[artipacked]
-      uses: actions/checkout@v6  # zizmor: ignore[unpinned-uses]
+      uses: actions/checkout@v7  # zizmor: ignore[unpinned-uses]
     - name: Install Tools
       run: |  # zizmor: ignore[template-injection]
         sudo apt-get update

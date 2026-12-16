@@ -68,7 +68,7 @@ jobs:
       CONFIG_FILE: ${{ inputs.config-file }}
     steps:
       - name: Check out Source Repository  # zizmor: ignore[artipacked]
-        uses: actions/checkout@v6  # zizmor: ignore[unpinned-uses]
+        uses: actions/checkout@v7  # zizmor: ignore[unpinned-uses]
 
       - name: Set up Python Environment
         uses: actions/setup-python@v6  # zizmor: ignore[unpinned-uses]

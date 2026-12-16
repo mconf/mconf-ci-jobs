@@ -67,7 +67,7 @@ jobs:
       chart_url: ${{ steps.publish.outputs.chart_url }}
     steps:
       - name: Checkout  # zizmor: ignore[artipacked]
-        uses: actions/checkout@v4  # zizmor: ignore[unpinned-uses]
+        uses: actions/checkout@v7  # zizmor: ignore[unpinned-uses]
 
       - name: Setup Helm
         uses: azure/setup-helm@v3  # zizmor: ignore[unpinned-uses]

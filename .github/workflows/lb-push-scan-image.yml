@@ -53,7 +53,7 @@ jobs:
       SCAN_ENABLED: ${{ inputs.scan_enabled || startsWith(github.ref, 'refs/tags/') }}
     steps:
       - name: Check out Source Repository  # zizmor: ignore[artipacked]
-        uses: actions/checkout@v6  # zizmor: ignore[unpinned-uses]
+        uses: actions/checkout@v7  # zizmor: ignore[unpinned-uses]
 
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3  # zizmor: ignore[unpinned-uses]
