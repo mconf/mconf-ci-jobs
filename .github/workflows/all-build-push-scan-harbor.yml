@@ -186,7 +186,7 @@ jobs:
 
       - name: Build and conditionally push image
         id: build
-        uses: docker/build-push-action@v5  # zizmor: ignore[unpinned-uses]
+        uses: docker/build-push-action@v7  # zizmor: ignore[unpinned-uses]
         with:
           context: ${{ inputs.context_path }}
           file: ${{ inputs.dockerfile_path }}
