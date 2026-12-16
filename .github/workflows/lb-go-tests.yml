@@ -21,7 +21,7 @@ jobs:
       DOCKERHUB_PASSWORD: ${{ secrets.DOCKERHUB_PASSWORD }}
     steps:
       - name: Check out Source Repository  # zizmor: ignore[artipacked]
-        uses: actions/checkout@v6  # zizmor: ignore[unpinned-uses]
+        uses: actions/checkout@v7  # zizmor: ignore[unpinned-uses]
 
       - name: Get Modified Go Files
         id: changed-go-files

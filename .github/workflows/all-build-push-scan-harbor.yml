@@ -133,7 +133,7 @@ jobs:
       TRIVY_DEBUG: ${{ inputs.trivy-debug }}
     steps:
       - name: Checkout code  # zizmor: ignore[artipacked]
-        uses: actions/checkout@v4  # zizmor: ignore[unpinned-uses]
+        uses: actions/checkout@v7  # zizmor: ignore[unpinned-uses]
 
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3  # zizmor: ignore[unpinned-uses]

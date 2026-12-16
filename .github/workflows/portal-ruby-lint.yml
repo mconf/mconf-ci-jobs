@@ -19,7 +19,7 @@ jobs:
           sudo DEBIAN_FRONTEND=noninteractive apt-get install --no-install-recommends -y \
             build-essential git libmariadb-dev libsqlite3-dev libyaml-dev pkg-config
       - name: Checkout code  # zizmor: ignore[artipacked]
-        uses: actions/checkout@v5  # zizmor: ignore[unpinned-uses]
+        uses: actions/checkout@v7  # zizmor: ignore[unpinned-uses]
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1  # zizmor: ignore[unpinned-uses]
         with:

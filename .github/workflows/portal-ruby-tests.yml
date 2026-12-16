@@ -37,7 +37,7 @@ jobs:
           --health-retries 5
     steps:
       - name: Checkout code  # zizmor: ignore[artipacked]
-        uses: actions/checkout@v5  # zizmor: ignore[unpinned-uses]
+        uses: actions/checkout@v7  # zizmor: ignore[unpinned-uses]
       - name: Install Chromium
         run: |
           sudo apt-get update
