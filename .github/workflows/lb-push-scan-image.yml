@@ -66,17 +66,23 @@ jobs:
 
       - name: Calculate Docker Tag
         id: tag
-        run: |  # zizmor: ignore[template-injection]
-          if [ "${{ github.event_name }}" == "pull_request" ]; then
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          HEAD_REF: ${{ github.head_ref }}
+          REF_NAME: ${{ github.ref_name }}
+          IMAGE_SUFFIX: ${{ inputs.image-suffix }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          if [ "$EVENT_NAME" == "pull_request" ]; then
           # Replace / with - to avoid conflict
-            TAG=$(echo "${{ github.head_ref }}" | sed 's/\//-/g')
+            TAG=$(echo "$HEAD_REF" | sed 's/\//-/g')
           else
-            TAG="${{github.ref_name}}"
+            TAG="$REF_NAME"
           fi
-          if [ -n "${{ inputs.image-suffix }}" ]; then
-            TAG="${TAG}${{ inputs.image-suffix }}"
+          if [ -n "$IMAGE_SUFFIX" ]; then
+            TAG="${TAG}${IMAGE_SUFFIX}"
           fi
-          echo "IMAGE=${{github.repository}}:$TAG" >> "$GITHUB_OUTPUT"
+          echo "IMAGE=$REPOSITORY:$TAG" >> "$GITHUB_OUTPUT"
 
       - name: Generate Docker Metadata
         id: meta
