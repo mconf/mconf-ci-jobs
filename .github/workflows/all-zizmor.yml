@@ -40,6 +40,8 @@ jobs:
           advanced-security: false
           annotations: true
           min-severity: high
+          # Pinned: a new release can add rules whose findings are not frozen yet
+          version: 1.32.0
 
       # Reruns the binary the action downloaded and verified, without exit codes,
       # so lower findings show up without a red "exit code" annotation
