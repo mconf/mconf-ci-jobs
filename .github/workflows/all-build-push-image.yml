@@ -103,7 +103,7 @@ jobs:
 
       - name: Build and push image
         id: build
-        uses: docker/build-push-action@v5  # zizmor: ignore[unpinned-uses]
+        uses: docker/build-push-action@v7  # zizmor: ignore[unpinned-uses]
         with:
           context: .
           file: ${{ inputs.dockerfile_path }}
